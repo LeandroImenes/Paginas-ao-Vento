@@ -1,0 +1,121 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-12-01T11:02:52.605Z",
+  "__export_source": "BACKTRON-5000",
+  "resources": [
+    {
+      "_id": "wrk_Paginasaovento_1796122972603",
+      "parentId": null,
+      "modified": 1796122972603,
+      "created": 1796122972603,
+      "name": "Projeto Paginasaovento",
+      "description": "Coleção gerada automaticamente pelo BACKTRON-5000",
+      "scope": "collection",
+      "_type": "workspace"
+    },
+    {
+      "_id": "fld_livros_1796122972605",
+      "parentId": "wrk_Paginasaovento_1796122972603",
+      "modified": 1796122972605,
+      "created": 1796122972605,
+      "name": "LIVROS",
+      "description": "Requisições da tabela livros",
+      "environment": {},
+      "environmentPropertyOrder": null,
+      "metaSortKey": -1796122972605,
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_list_livros_1796122972605",
+      "parentId": "fld_livros_1796122972605",
+      "modified": 1796122972605,
+      "created": 1796122972605,
+      "url": "http://localhost:3000/livros",
+      "name": "Listar livros",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": -100,
+      "_type": "request"
+    },
+    {
+      "_id": "req_getid_livros_1796122972605",
+      "parentId": "fld_livros_1796122972605",
+      "modified": 1796122972605,
+      "created": 1796122972605,
+      "url": "http://localhost:3000/livros/1",
+      "name": "Buscar livro por ID",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": -90,
+      "_type": "request"
+    },
+    {
+      "_id": "req_post_livros_1796122972605",
+      "parentId": "fld_livros_1796122972605",
+      "modified": 1796122972605,
+      "created": 1796122972605,
+      "url": "http://localhost:3000/livros",
+      "name": "Cadastrar livro",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"titulo\": \"valor_titulo\",\n  \"autor\": \"valor_autor\",\n  \"imagem_url\": \"valor_imagem_url\",\n  \"preco\": \"valor_preco\",\n  \"data_cadastro\": \"valor_data_cadastro\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -80,
+      "_type": "request"
+    },
+    {
+      "_id": "req_put_livros_1796122972605",
+      "parentId": "fld_livros_1796122972605",
+      "modified": 1796122972605,
+      "created": 1796122972605,
+      "url": "http://localhost:3000/livros/1",
+      "name": "Alterar livro",
+      "method": "PUT",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"titulo\": \"valor_titulo\",\n  \"autor\": \"valor_autor\",\n  \"imagem_url\": \"valor_imagem_url\",\n  \"preco\": \"valor_preco\",\n  \"data_cadastro\": \"valor_data_cadastro\"\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -70,
+      "_type": "request"
+    },
+    {
+      "_id": "req_del_livros_1796122972605",
+      "parentId": "fld_livros_1796122972605",
+      "modified": 1796122972605,
+      "created": 1796122972605,
+      "url": "http://localhost:3000/livros/1",
+      "name": "Excluir livro",
+      "method": "DELETE",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": -60,
+      "_type": "request"
+    }
+  ]
+}
