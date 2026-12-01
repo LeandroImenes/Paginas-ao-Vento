@@ -32,7 +32,6 @@
 header {
     width: 100%;
     height: 200px;
-    border-bottom: 2px black;
 }
 
 footer {
@@ -78,7 +77,8 @@ button:active {
 .listar-livros {
     display: flex;
     flex-wrap: wrap;
-    gap: 80px;
+    gap: 90px;
+    justify-content: center;
 }
 
 .listar-livros p {
@@ -233,6 +233,9 @@ a{
 .compras{
     margin-top: 30px;
     margin-bottom: 30px;
+    margin-left: 110px;
+    font-size: 25px;
+    background-color: white;
 }
 .card{
     width: 1300px;
@@ -243,4 +246,13 @@ a{
 }
 .titulo-secao h2{
     margin-top: 30px;
+}
+.principal{
+    padding:  50px;
+}
+.textos{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px;
 }

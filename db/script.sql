@@ -2,18 +2,18 @@ drop database if exists paginas_vento;
 create database paginas_vento;
 use paginas_vento;
 
-create table livros(
-    id int primary key auto_increment,
-    titulo varchar (50) not null,
-    autor varchar (50) not null,
-    descricao varchar (100) not null,
-    data_lancamento date,
-    genero varchar (50) not null,
-    imagem varchar (500) not null,
-    quantidade int not null,  
-    estado enum('usado', 'novo'),
-    preco decimal (10,2) not null,
-    data_cadastro datetime default current_timestamp
+CREATE TABLE livros (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    titulo VARCHAR(50) NOT NULL,
+    autor VARCHAR(50) NOT NULL,
+    descricao VARCHAR(100) NOT NULL,
+    data_lancamento DATE,
+    genero VARCHAR(50) NOT NULL,
+    imagem VARCHAR(500) NOT NULL,
+    quantidade INT NOT NULL,
+    estado ENUM('usado', 'novo'),
+    preco DECIMAL(10,2) NOT NULL,
+    data_cadastro DATETIME DEFAULT CURRENT_TIMESTAMP
 );
 describe livros;
 
