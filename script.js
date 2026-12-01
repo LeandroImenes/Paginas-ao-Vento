@@ -12,7 +12,6 @@ let idEditando = null
 btnCadastrar.addEventListener("click", () => {
     modal.showModal();
 })
-
 btnCancelar.addEventListener("click", () => {
     modal.close();
 })
@@ -38,7 +37,7 @@ async function carregarLivros() {
         
         //Renderizar
         livros.forEach(livro => {
-            criarCard(livro.titulo, livro.autor, livro.genero, livro.imagem, livro.preco, livro.id)
+            criarCard(livro.titulo, livro.autor, livro.descricao, livro.data_lancamento, livro.genero, livro.imagem, livro.quantidade, livro.estado, livro.preco, livro.id)
         })
     } catch (erro) {
         console.error("Erro ao carregar livros:", erro)
@@ -61,8 +60,12 @@ async function cadastrarLivro() {
     const novoLivro = {
         titulo: document.getElementById("titulo").value.trim(),
         autor: document.getElementById("autor").value.trim(),
+        descricao: document.getElementById("descricao").value.trim(),
+        data_lancamento: document.getElementById("data_lancamento").value.trim(),
         genero: document.getElementById("genero").value.trim(),
         imagem: document.getElementById("imagem").value.trim(),
+        quantidade: document.getElementById("quantidade").value.trim(),
+        estado: document.getElementById("estado").value.trim(),
         preco: Number(document.getElementById("preco").value)
     }
     try {
@@ -90,8 +93,12 @@ async function atualizarLivro(id) {
     const livroAtualizado = {
         titulo: document.getElementById("titulo").value.trim(),
         autor: document.getElementById("autor").value.trim(),
+        descricao: document.getElementById("descricao").value.trim(),
+        data_lancamento: document.getElementById("data_lancamento").value.trim(),
         genero: document.getElementById("genero").value.trim(),
         imagem: document.getElementById("imagem").value.trim(),
+        quantidade: document.getElementById("quantidade").value.trim(),
+        estado: document.getElementById("estado").value.trim(),
         preco: Number(document.getElementById("preco").value)
     }
     try{
@@ -130,7 +137,7 @@ async function deletarLivro(id) {
     
 }
 
-function criarCard(titulo,  autor, genero, imagem, preco, id){
+function criarCard(titulo,  autor, descricao, data_lacamento, genero, imagem, quantidade, estado, preco, id){
     const card = document.createElement("article")
     card.classList.add("card-livro")
 
@@ -144,18 +151,30 @@ function criarCard(titulo,  autor, genero, imagem, preco, id){
     const info = document.createElement("div")
     info.classList.add("info-livro")
 
-    const titulo = document.createElement("h3")
-    titulo.textContent = titulo
+    const nomeTitulo = document.createElement("h3")
+    nomeTitulo.textContent = "Título: " + titulo;
 
     const nomeAutor = document.createElement("p")
     nomeAutor.textContent = "Autor: " + autor;
 
+    const nomeDescricao = document.createElement("p")
+    nomeDescricao.textContent = "Descrição: " + descricao;
+
+    const nomeData_lancamento = document.createElement("p")
+    nomeData_lancamento.textContent = "Data de Lançamento: " + data_lacamento; 
+
     const nomeGenero = document.createElement("p")
     nomeGenero.textContent = "Gênero: " + genero;
 
+    const nomeQuantidade = document.createElement("p")
+    nomeQuantidade.textContent = "Quantidade: " + quantidade;
+
+    const nomeEstado = document.createElement("p")
+    nomeEstado.textContent = "Estado: " + estado;
+
     const valor = document.createElement("strong")
     valor.classList.add("preco")
-    valor.textContent =(prec).toLocaleString("pt-BR", { style: "currency", currency: "BRL" }
+    valor.textContent =(preco).toLocaleString("pt-BR", { style: "currency", currency: "BRL" }
 )
     //Botões para editar e excluir
     const acoesCard = document.createElement("div")
@@ -171,8 +190,12 @@ function criarCard(titulo,  autor, genero, imagem, preco, id){
         idEditando = id
         document.getElementById("titulo").value = titulo 
         document.getElementById("autor").value = autor
+        document.getElementById("descricao").value = descricao
+        document.getElementById("data_lancamento").value = data_lacamento
         document.getElementById("genero").value = genero
         document.getElementById("imagem").value = imagem
+        document.getElementById("quantidade").value = quantidade
+        document.getElementById("estado").value = estado
         document.getElementById("preco").value = preco
         modal.showModal()
     }) 
@@ -180,11 +203,11 @@ function criarCard(titulo,  autor, genero, imagem, preco, id){
     btnExcluir.type = "button"
     btnExcluir.classList.add("btn-excluir")
     btnExcluir.textContent = "Excluir"
-    btnExcluir.addEventListener("click",()=>deletarJogo(id))   
+    btnExcluir.addEventListener("click",()=>deletarLivro(id))   
 
     acoesCard.append(btnEditar, btnExcluir)
-    info.append(titulo, nomeAutor, nomeGenero, valor, acoesCard)
+    info.append(nomeTitulo, nomeAutor, nomeGenero, valor, acoesCard)
     card.append(capa, info)
     lista.append(card)
 }
-carregarJogos()
+carregarLivros()

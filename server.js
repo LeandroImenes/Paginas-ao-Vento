@@ -18,7 +18,7 @@ db.connect((erro)=>{
 })
 
 const mostrarLivros =(req, res) => {
-    const sql = "SELECT id, titulo, autor, genero, imagem_url AS imagem, preco FROM livros"
+    const sql = "SELECT id, titulo, autor, descricao, data_lancamento, genero, imagem, quantidade, estado, preco FROM livros"
     db.query(sql,(erro, resultados)=>{
     if(erro){
         return res.status(500).send("Erro ao consultar o BD")
@@ -28,11 +28,11 @@ const mostrarLivros =(req, res) => {
 }
 
 const novoLivro = (req, res)=>{
-    const{titulo, autor, genero, imagem, preco} = req.body
+    const{titulo, autor, descricao, data_lacamento, genero, imagem, quantidade, estado, preco} = req.body
 
     if(titulo && autor && genero && imagem && preco){
-        const sql = "INSERT INTO livros (titulo, autor, genero, imagem_url, preco) VALUES (?, ?, ?, ?)";
-        const valores = [titulo, autor, genero, imagem, preco];
+        const sql = "INSERT INTO livros (titulo, autor, descricao, data_lancamento, genero, imagem, quantidade, estado, preco) VALUES (?, ?, ?, ?)";
+        const valores = [titulo, autor, descricao, data_lancamento, genero, imagem, quantidade, estado, preco];
 
         db.query(sql, valores,(erro, resultado) => {
             if(erro){
@@ -47,11 +47,11 @@ const novoLivro = (req, res)=>{
 
 const atualizarLivro = (req, res)=>{
     const {id} = req.params
-    const {titulo, autor, genero, imagem_url, preco} = req.body
+    const {titulo, autor, descricao, data_lancamento, genero, imagem, quantidade, estado, preco} = req.body
 
-    if(titulo && autor && genero && imagem_url && preco){
-        const sql = "UPDATE livors SET titulo = ?, autor = ?, genero = ?, imagem_url = ?, preco = ? WHERE id = ?"
-        const valores = [titulo, autor, genero, imagem_url, preco, id]
+    if(titulo && autor && descricao && data_lancamento && genero && imagem && quantidade && estado && preco){
+        const sql = "UPDATE livors SET titulo = ?, autor = ?, descricao = ?, data_lancamento = ?, genero = ?, imagem = ?, quantidade = ?, estado = ?, preco = ? WHERE id = ?"
+        const valores = [titulo, autor, descricao, data_lancamento, genero, imagem, quantidade, estado, preco, id]
 
         db.query(sql,valores,(erro, resultado)=>{
             if(erro){

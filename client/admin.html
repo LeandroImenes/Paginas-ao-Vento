@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" class="css">
+    <title>Páginas ao Vento</title>
+</head>
+<header>
+    <div class="logo">
+        <img src="/docs/logo.png">
+    </div>
+    <div class="banner">
+        <img src="/docs/banner.png">
+    </div>
+</header>
+<body>
+    <main class="container">
+        <div class="titulo-secao">
+            <div class="textozez">
+                <h2>Edite o Estoque</h2>
+                <button id="btnCadastrar" type="button">+ Cadastrar Livro</button>
+            </div>
+        </div>
+        <section id="listarLivros" class="listar-livros">
+            <p id="mensagemVazia">Nenhum livro cadastrado</p>
+        </section>
+    </main>
+    <dialog id="modalCadastro">
+        <h2>Novo Livro</h2>
+        <form id="formLivro">
+            <label for="titulo">Nome do livro</label>
+            <input type="text" id="titulo" name="titulo" required>
+            <label for="autor">Nome do autor</label>
+            <input type="text" id="autor" name="autor" required>
+            <label for="genero">Genero do livro </label>
+            <input type="text" id="genero" name="genero" required>
+            <label for="imagem">URL da imagem do livro</label>
+            <input type="url" id="imagem" name="imagem" placeholder="https://site.com/capa.jpg" required>
+            <label for="preco">Preço (R$)</label>
+            <input type="number" id="preco" name="preco" min="0.01" step="0.01" required>
+            <div class="acoes">
+                <button type="button" id="btnCancelar" class="cancelar">Cancelar</button>
+                <button type="submit">Salvar jogo</button>
+            </div>
+        </form>
+    </dialog>
+    <script src="../script.js"></script>
+</body>
+<footer>
+    <p>© 2026 - Páginas ao Vento - Todos os direitos reservados.</p>
+</footer>
+
+</html>
