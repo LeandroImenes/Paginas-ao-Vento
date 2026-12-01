@@ -19,7 +19,7 @@
 <body>
     <main class="container">
         <div class="titulo-secao">
-            <div>
+            <div class="principal">
                 <h2>Compre seus livros</h2>
                 <button id="btnCadastrar" type="button">+ Cadastrar Livro</button>
                 <button><a href="login.html">Acessar o painel do administrador</a></button>
@@ -47,7 +47,11 @@
             <label for="quantidade">Quantidade do livro</label>
             <input type="number" id="quantidade" name="quantidade" required>
             <label for="estado">Estado do Livro</label>
-            <input type="enum" id="estado" name="estado" required>
+            <select id="estado" name="estado" required>
+                <option value="">Selecione o estado</option>
+                <option value="novo">Novo</option>
+                <option value="usado">Usado</option>
+            </select>
             <label for="preco">Preco (R$)</label>
             <input type="number" id="preco" name="preco" min="0.01" step="0.01" required>
             <div class="acoes">
@@ -57,22 +61,22 @@
         </form>
     </dialog>
 
-    <section class="sobreNos">
-        <div class="card">
-            <h2>Sobre Nos</h2>
-            <p>Somos a Paginas ao Vento, sua loja favorita de mangas e HQs. A Paginas ao Vento foi criada com o intuito
-                de facilitar a venda de mangas e HQs para publicos adolescentes</p>
-        </div>
-    </section>
+    <div class="textos">
+        <section class="sobreNos">
+            <div class="card">
+                <h2>Sobre Nós</h2>
+                <p>Somos a Paginas ao Vento, sua loja favorita de mangas e HQs. A Paginas ao Vento foi criada com o intuito de facilitar o acesso a cultura de mangas e HQs para publicos adolescentes</p>
+            </div>
+        </section>
 
-    <section class="compras">
-        <div class="card">
-            <h2>Como realizar uma compra ?</h2>
-            <p>Va para a pagina web da loja cliquando no cabeçalho "livros", escolha um manga ou HQ de sua preferencia e
-                clique em comprar, apos isso escolha a forma de pagamento e sua localizacao. Seu livro chegara em ate 12
-                dias !!!</p>
-        </div>
-    </section>
+        <section class="compras">
+            <div class="card">
+                <h2>Como realizar uma compra ?</h2>
+                <p>Va para a pagina web da loja clicando no cabeçalho "livros", escolha um manga ou HQ de sua
+                    preferencia e clique em comprar, apos isso escolha a forma de pagamento e sua localizacao. Seu livro chegara em ate 12 dias !!!</p>
+            </div>
+        </section>
+    </div>
 
     <script src="../script.js"></script>
 </body>
