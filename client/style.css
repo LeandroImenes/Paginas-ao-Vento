@@ -98,44 +98,52 @@ button:active {
     border: 1px solid black;
     box-shadow: 0 4px 12px #2d2aff;
     width: 380px;
-    height: 440px;
+    min-height: 440px;
+    height: auto;
 }
-
 .capa {
     width: 100%;
-    height: 200px;
-    background: #2929;
-    color: #f5f1e8;
+    height: 250px;
+    flex-shrink: 0;
+    background: #f2f2f2;
     display: flex;
     justify-content: center;
     align-items: center;
     overflow: hidden;
 }
 
+.capa img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
 .info-livro {
     padding: 18px;
     display: flex;
     flex-direction: column;
-    height: calc(440px-200px);
+    flex-grow: 1;
     box-sizing: border-box;
 }
 
 .info-livro h3 {
     margin-bottom: 8px;
-    font-size: 30px;
+    font-size: 25px;
 }
 
 .info-livro p {
     margin-top: 8px;
     color: #70676f;
     overflow-wrap: anywhere;
+    line-height: 1.3;
 }
 
 .preco {
     display: block;
     color: #1c51ed;
     font-size: 20px;
-    margin-top: 16px
+    margin-top: 16px;
 }
 
 dialog {
