@@ -224,25 +224,21 @@ a{
     color: white;
 }
 
+.compras,
 .sobreNos{
-    margin-left: 110px;
-    font-size: 25px;
-    margin-top: 30px;
-    background-color: white;
-}
-.compras{
     margin-top: 30px;
     margin-bottom: 30px;
     margin-left: 110px;
     font-size: 25px;
+    color: white;
     background-color: white;
 }
 .card{
     width: 1300px;
     height: 200px;
-    background-color: #ffffff;
+    background-color: #3681f1;
     border-radius: 5px;
-    box-shadow: 4px 4px 4px 4px rgb(0 0 0 / 0.3);
+    box-shadow: 4px 4px 4px 4px rgba(30, 100, 252, 0.3);
 }
 .titulo-secao h2{
     margin-top: 30px;
@@ -255,4 +251,8 @@ a{
     flex-direction: column;
     justify-content: center;
     padding: 50px;
+}
+.textos p,
+.textos h2{
+    padding: 10px;
 }
