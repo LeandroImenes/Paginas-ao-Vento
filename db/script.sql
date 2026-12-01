@@ -11,7 +11,7 @@ create table livros(
     genero varchar (50) not null,
     imagem varchar (500) not null,
     quantidade int not null,  
-    estado enum('Usado', 'Novo'),
+    estado enum('usado', 'novo'),
     preco decimal (10,2) not null,
     data_cadastro datetime default current_timestamp
 );

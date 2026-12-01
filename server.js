@@ -28,9 +28,9 @@ const mostrarLivros =(req, res) => {
 }
 
 const novoLivro = (req, res)=>{
-    const{titulo, autor, descricao, data_lacamento, genero, imagem, quantidade, estado, preco} = req.body
+    const{titulo, autor, descricao, data_lancamento, genero, imagem, quantidade, estado, preco} = req.body
 
-    if(titulo && autor && genero && imagem && preco){
+    if(titulo && autor && descricao && data_lancamento && genero && imagem && quantidade && estado && preco){
         const sql = "INSERT INTO livros (titulo, autor, descricao, data_lancamento, genero, imagem, quantidade, estado, preco) VALUES (?, ?, ?, ?)";
         const valores = [titulo, autor, descricao, data_lancamento, genero, imagem, quantidade, estado, preco];
 

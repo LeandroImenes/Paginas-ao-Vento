@@ -223,3 +223,24 @@ a{
     text-decoration: none;
     color: white;
 }
+
+.sobreNos{
+    margin-left: 110px;
+    font-size: 25px;
+    margin-top: 30px;
+    background-color: white;
+}
+.compras{
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.card{
+    width: 1300px;
+    height: 200px;
+    background-color: #ffffff;
+    border-radius: 5px;
+    box-shadow: 4px 4px 4px 4px rgb(0 0 0 / 0.3);
+}
+.titulo-secao h2{
+    margin-top: 30px;
+}

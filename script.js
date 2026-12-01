@@ -152,7 +152,7 @@ function criarCard(titulo,  autor, descricao, data_lacamento, genero, imagem, qu
     info.classList.add("info-livro")
 
     const nomeTitulo = document.createElement("h3")
-    nomeTitulo.textContent = "Título: " + titulo;
+    nomeTitulo.textContent = titulo;
 
     const nomeAutor = document.createElement("p")
     nomeAutor.textContent = "Autor: " + autor;

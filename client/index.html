@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,6 +15,7 @@
         <img src="/docs/banner.png">
     </div>
 </header>
+
 <body>
     <main class="container">
         <div class="titulo-secao">
@@ -34,9 +36,9 @@
             <input type="text" id="titulo" name="titulo" required>
             <label for="autor">Nome do autor</label>
             <input type="text" id="autor" name="autor" required>
-            <label for="descricao">Descrição</label>
+            <label for="descricao">Descricao</label>
             <input type="text" id="descricao" name="descricao" required>
-            <label for="data_lancamento">Data de Lançamento</label>
+            <label for="data_lancamento">Data de Lancamento</label>
             <input type="date" id="data_lancamento" name="data_lancamento" required>
             <label for="genero">Genero do livro </label>
             <input type="text" id="genero" name="genero" required>
@@ -46,7 +48,7 @@
             <input type="number" id="quantidade" name="quantidade" required>
             <label for="estado">Estado do Livro</label>
             <input type="enum" id="estado" name="estado" required>
-            <label for="preco">Preço (R$)</label>
+            <label for="preco">Preco (R$)</label>
             <input type="number" id="preco" name="preco" min="0.01" step="0.01" required>
             <div class="acoes">
                 <button type="button" id="btnCancelar" class="cancelar">Cancelar</button>
@@ -56,14 +58,26 @@
     </dialog>
 
     <section class="sobreNos">
-        <h2>Sobre Nós</h2>
-        <p></p>
+        <div class="card">
+            <h2>Sobre Nos</h2>
+            <p>Somos a Paginas ao Vento, sua loja favorita de mangas e HQs. A Paginas ao Vento foi criada com o intuito
+                de facilitar a venda de mangas e HQs para publicos adolescentes</p>
+        </div>
+    </section>
+
+    <section class="compras">
+        <div class="card">
+            <h2>Como realizar uma compra ?</h2>
+            <p>Va para a pagina web da loja cliquando no cabeçalho "livros", escolha um manga ou HQ de sua preferencia e
+                clique em comprar, apos isso escolha a forma de pagamento e sua localizacao. Seu livro chegara em ate 12
+                dias !!!</p>
+        </div>
     </section>
 
     <script src="../script.js"></script>
 </body>
 <footer>
-    <p>© 2026 - Páginas ao Vento - Todos os direitos reservados.</p>
+    <p>© 2026 - Paginas ao Vento - Todos os direitos reservados.</p>
 </footer>
 
 </html>
