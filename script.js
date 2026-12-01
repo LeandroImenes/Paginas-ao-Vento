@@ -206,7 +206,8 @@ function criarCard(titulo,  autor, descricao, data_lacamento, genero, imagem, qu
     btnExcluir.addEventListener("click",()=>deletarLivro(id))   
 
     acoesCard.append(btnEditar, btnExcluir)
-    info.append(nomeTitulo, nomeAutor, nomeGenero, valor, acoesCard)
+    info.append( nomeTitulo, nomeAutor,
+    nomeDescricao, nomeData_lancamento, nomeGenero, nomeQuantidade, nomeEstado, valor, acoesCard)
     card.append(capa, info)
     lista.append(card)
 }

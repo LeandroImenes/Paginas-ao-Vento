@@ -31,7 +31,7 @@ const novoLivro = (req, res)=>{
     const{titulo, autor, descricao, data_lancamento, genero, imagem, quantidade, estado, preco} = req.body
 
     if(titulo && autor && descricao && data_lancamento && genero && imagem && quantidade && estado && preco){
-        const sql = "INSERT INTO livros (titulo, autor, descricao, data_lancamento, genero, imagem, quantidade, estado, preco) VALUES (?, ?, ?, ?)";
+        const sql = "INSERT INTO livros (titulo, autor, descricao, data_lancamento, genero, imagem, quantidade, estado, preco) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)";
         const valores = [titulo, autor, descricao, data_lancamento, genero, imagem, quantidade, estado, preco];
 
         db.query(sql, valores,(erro, resultado) => {
@@ -50,7 +50,7 @@ const atualizarLivro = (req, res)=>{
     const {titulo, autor, descricao, data_lancamento, genero, imagem, quantidade, estado, preco} = req.body
 
     if(titulo && autor && descricao && data_lancamento && genero && imagem && quantidade && estado && preco){
-        const sql = "UPDATE livors SET titulo = ?, autor = ?, descricao = ?, data_lancamento = ?, genero = ?, imagem = ?, quantidade = ?, estado = ?, preco = ? WHERE id = ?"
+        const sql = "UPDATE livros SET titulo = ?, autor = ?, descricao = ?, data_lancamento = ?, genero = ?, imagem = ?, quantidade = ?, estado = ?, preco = ? WHERE id = ?"
         const valores = [titulo, autor, descricao, data_lancamento, genero, imagem, quantidade, estado, preco, id]
 
         db.query(sql,valores,(erro, resultado)=>{
