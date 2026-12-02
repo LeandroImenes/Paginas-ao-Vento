@@ -17,6 +17,30 @@ db.connect((erro)=>{
     }
 })
 
+const login = async (req, res) => {
+  const { email, senha } = req.body;
+
+  if (!email || !senha) {
+    return res.status(400).json({ erro: 'Preencha email e senha.' });
+  }
+  try {
+    const [rows] = await db.promise().query(
+      'SELECT id, nome, email FROM admin WHERE email = ? AND senha = ?',
+      [email, senha]
+    );
+    if (rows.length === 0) {
+      return res.status(401).json({ erro: 'Email ou senha incorretos.' });
+    }
+    return res.status(200).json({ 
+      mensagem: 'Login realizado com sucesso!',
+      usuario: rows[0],
+      redirectUrl: 'http://127.0.0.1:5500/client/admin.html' 
+    });
+  } catch (err) {
+    return res.status(500).json({ erro: err.message });
+  }
+};
+
 const mostrarLivros =(req, res) => {
     const sql = "SELECT id, titulo, autor, descricao, data_lancamento, genero, imagem, quantidade, estado, preco FROM livros"
     db.query(sql,(erro, resultados)=>{
@@ -85,6 +109,7 @@ app.use(express.urlencoded({extended: true}))
 
 const porta = 3000
 
+app.post("/login", login)
 app.get("/listar", mostrarLivros)
 app.post("/cadastrar", novoLivro)
 app.put("/atualizar/:id", atualizarLivro)

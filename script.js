@@ -163,14 +163,8 @@ function criarCard(titulo,  autor, descricao, data_lacamento, genero, imagem, qu
     const nomeData_lancamento = document.createElement("p")
     const data = String(data_lacamento).substring(0, 10)
     const [ano, mes, dia] = data.split("-")
-    const meses = [
-        "janeiro", "fevereiro", "março",
-        "abril", "maio", "junho",
-        "julho", "agosto", "setembro",
-        "outubro", "novembro", "dezembro"
-    ]
-nomeData_lancamento.textContent =
-    "Lançamento: " + meses[Number(mes) - 1] + " de " + ano
+    const meses = [ "janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro" ]
+    nomeData_lancamento.textContent = "Lançamento: " + meses[Number(mes) - 1] + " de " + ano
 
     const nomeGenero = document.createElement("p")
     nomeGenero.textContent = "Gênero: " + genero;
