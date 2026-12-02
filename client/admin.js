@@ -173,8 +173,7 @@ function criarCard(livro) {
     const [ano, mes] = data.split("-");
     const meses = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
     const nomeData = document.createElement("p");
-    nomeData.textContent = "Lançamento: " +
-        meses[Number(mes) - 1] + " de " + ano;
+    nomeData.textContent = "Lançamento: " + meses[Number(mes) - 1] + " de " + ano;
 
     const nomeGenero = document.createElement("p");
     nomeGenero.textContent = "Gênero: " + livro.genero;
@@ -208,7 +207,6 @@ function criarCard(livro) {
         document.getElementById("preco").value = livro.preco;
         tituloModal.textContent = "Editar Livro";
         modal.showModal();
-
     });
 
     const btnExcluir = document.createElement("button");
