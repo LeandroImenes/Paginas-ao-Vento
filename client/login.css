@@ -4,6 +4,14 @@
     box-sizing: border-box;
 }
 
+@font-face {
+    font-family: 'Manga';
+    src: url('../fonts/mangat.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
 body {
     min-height: 100vh;
     display: flex;
@@ -61,6 +69,7 @@ input[type="password"] {
     border: 2px solid #e0e0e0;
     border-radius: 10px;
     font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
     outline: none;
     transition: 0.3s;
 }
@@ -95,4 +104,8 @@ input[type="submit"]:hover {
     section {
         padding: 30px 20px;
     }
+}
+input[type="email"]::placeholder,
+input[type="password"]::placeholder {
+    font-family: 'Manga', Arial, Helvetica, sans-serif;
 }
