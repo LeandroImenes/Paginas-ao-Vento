@@ -63,7 +63,6 @@ button {
     cursor: pointer;
     transition: transform 0.3s ease;
     margin-top: 45px;
-    /*deixa a distancia certa dentro do info-livros, mas também deixa o botão cadastrar livro colado no card*/
 }
 
 button:hover {
@@ -98,7 +97,7 @@ button:active {
     border: 1px solid black;
     box-shadow: 0 4px 12px #2d2aff;
     width: 380px;
-    min-height: 440px;
+    min-height: 480px;
     height: auto;
 }
 .capa {
@@ -224,7 +223,8 @@ footer p {
 .acoes-card {
     display: flex;
     gap: 8px;
-    margin-top: 14px;
+    margin-top: auto;
+    padding-top: 14px;
 }
 a{
     display: flex;
