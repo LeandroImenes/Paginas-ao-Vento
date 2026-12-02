@@ -215,8 +215,7 @@ nomeData_lancamento.textContent =
     btnExcluir.addEventListener("click",()=>deletarLivro(id))   
 
     acoesCard.append(btnEditar, btnExcluir)
-    info.append( nomeTitulo, nomeAutor,
-    nomeDescricao, nomeData_lancamento, nomeGenero, nomeQuantidade, nomeEstado, valor, acoesCard)
+    info.append( nomeTitulo, nomeAutor, nomeDescricao, nomeData_lancamento, nomeGenero, nomeQuantidade, nomeEstado, valor, acoesCard)
     card.append(capa, info)
     lista.append(card)
 }
