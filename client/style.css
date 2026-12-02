@@ -265,3 +265,14 @@ a{
 .textos h2{
     padding: 10px;
 }
+
+dialog input,
+dialog select,
+dialog textarea{
+    font-family: Arial, Helvetica, sans-serif !important;
+}
+dialog form label,
+dialog input::placeholder,
+dialog textarea::placeholder{
+    font-family: 'Manga', Arial, Helvetica, sans-serif;
+}
