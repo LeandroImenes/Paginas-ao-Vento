@@ -1,99 +1,55 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css" class="css">
+    <link rel="stylesheet" href="style.css">
     <title>Páginas ao Vento</title>
 </head>
-<header>
-    <div class="logo">
-        <img src="/docs/logo.png">
-    </div>
-
-    <div class="banner">
-        <img src="/docs/banner.png">
-    </div>
-    <nav>
-        <li><a href="#livros">Livros</a></li>
-        <li><a href="#informacoes">Informações</a></li>
-    </nav>
-</header>
 
 <body>
+    <header>
+        <div class="logo">
+            <img src="/docs/logo.png" alt="Logo Páginas ao Vento">
+        </div>
+        <div class="banner">
+            <img src="/docs/banner.png" alt="Banner da loja">
+        </div>
+        <nav>
+            <li><a href="#livros">Livros</a></li>
+            <li><a href="#informacoes">Informações</a></li>
+        </nav>
+    </header>
     <main class="container">
         <div class="titulo-secao">
             <div class="principal">
                 <h2>Compre seus livros</h2>
-                <button id="btnCadastrar" type="button">+ Cadastrar Livro</button>
-                <button><a href="login.html">Acessar o painel do administrador</a></button>
             </div>
         </div>
-        <section id="listarLivros" class="listar-livros">
+        <section id="livros" class="listar-livros">
             <p id="mensagemVazia">Nenhum livro cadastrado</p>
         </section>
     </main>
-    <section id="livros">
-        <dialog id="modalCadastro">
-            <h2>Novo Livro</h2>
-            <form id="formLivro">
-                <label for="titulo">Nome do livro</label>
-                <input type="text" id="titulo" name="titulo" required>
-                <label for="autor">Nome do autor</label>
-                <input type="text" id="autor" name="autor" required>
-                <label for="descricao">Descricao</label>
-                <input type="text" id="descricao" name="descricao" required>
-                <label for="data_lancamento">Data de Lancamento</label>
-                <input type="date" id="data_lancamento" name="data_lancamento" required>
-                <label for="genero">Genero do livro </label>
-                <input type="text" id="genero" name="genero" required>
-                <label for="imagem">URL da imagem do livro</label>
-                <input type="url" id="imagem" name="imagem" placeholder="https://site.com/capa.jpg" required>
-                <label for="quantidade">Quantidade</label>
-                <input type="number" id="quantidade" name="quantidade" min="0" required>
-                <label for="estado">Estado do Livro</label>
-                <select id="estado" name="estado" required>
-                    <option value="">Selecione o estado</option>
-                    <option value="novo">Novo</option>
-                    <option value="usado">Usado</option>
-                </select>
-                <label for="preco">Preco (R$)</label>
-                <input type="number" id="preco" name="preco" min="0.01" step="0.01" required>
-                <div class="acoes">
-                    <button type="button" id="btnCancelar" class="cancelar">Cancelar</button>
-                    <button type="submit">Salvar jogo</button>
-                </div>
-            </form>
-        </dialog>
-    </section>
-
     <section id="informacoes">
         <div class="textos">
             <section class="sobreNos">
                 <div class="card">
                     <h2>Sobre Nós</h2>
-                    <p>Somos a Páginas ao Vento, sua loja favorita de mangás e HQs. A Páginas ao Vento foi criada com o
-                        intuito de facilitar o acesso à cultura de mangás e HQs para todos os públicos</p>
+                    <p>Somos a Páginas ao Vento, sua loja favorita de mangás e HQs. A Páginas ao Vento foi criada com o intuito de facilitar o acesso à cultura de mangás e HQs para todos os públicos.</p>
                 </div>
             </section>
-
             <section class="compras">
                 <div class="card">
-                    <h2>Como realizar uma compra ?</h2>
-                    <p>Vá para a página web da loja clicando no cabeçalho "livros", escolha um manga ou HQ de sua
-                        prêferencia e clique em comprar. Após isso, escolha a forma de pagamento e sua localização.
-                        Finalize
-                        a compra e se divirta com seu livro!</p>
+                    <h2>Como realizar uma compra?</h2>
+                    <p>Vá para a página web da loja clicando no cabeçalho "Livros", escolha um mangá ou HQ de sua preferência e clique em comprar. Após isso, escolha a forma de pagamento e sua localização. Finalize a compra e se divirta com seu livro!</p>
                 </div>
             </section>
         </div>
     </section>
-
+    <footer>
+        <p>© 2026 - Páginas ao Vento - Todos os direitos reservados.</p>
+    </footer>
     <script src="../script.js"></script>
 </body>
-<footer>
-    <p>© 2026 - Paginas ao Vento - Todos os direitos reservados.</p>
-</footer>
-
 </html>
