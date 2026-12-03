@@ -3,32 +3,50 @@ const API_URL = "http://localhost:3000";
 
 const lista = document.getElementById("livros");
 const mensagemVazia = document.getElementById("mensagemVazia");
+const pesquisaLivros = document.getElementById("pesquisaLivros");
+
+let todosLivros = [];
 
 async function carregarLivros() {
     try {
         const resposta = await fetch(API_URL + "/listar");
-
         if (!resposta.ok) {
             throw new Error("Erro ao buscar livros");
         }
         const livros = await resposta.json();
         console.log("Livros recebidos:", livros);
-        lista.innerHTML = "";
-        if (livros.length === 0) {
-            mensagemVazia.hidden = false;
-            lista.appendChild(mensagemVazia);
-            return;
-        }
-        mensagemVazia.hidden = true;
-        livros.forEach(livro => {
-            criarCard(livro);
-        });
+        todosLivros = livros;
+        exibirLivros(todosLivros);
     } catch (erro) {
         console.error("Erro ao carregar livros:", erro);
         mensagemVazia.hidden = false;
         mensagemVazia.textContent = "Não foi possível carregar os livros.";
     }
 }
+
+function exibirLivros(livros) {
+    lista.innerHTML = "";
+    if (livros.length === 0) {
+        mensagemVazia.hidden = false;
+        if (todosLivros.length === 0) {
+            mensagemVazia.textContent = "Nenhum livro cadastrado";
+        } else {
+            mensagemVazia.textContent = "Nenhum livro encontrado.";
+        }
+        lista.appendChild(mensagemVazia);
+        return;
+    }
+    mensagemVazia.hidden = true;
+    livros.forEach(livro => {
+        criarCard(livro);
+    });
+}
+
+pesquisaLivros.addEventListener("input", function() {
+    const pesquisa = pesquisaLivros.value.toLowerCase();
+    const filtrados = todosLivros.filter(livro =>livro.titulo.toLowerCase().includes(pesquisa));
+    exibirLivros(filtrados);
+});
 
 function criarCard(livro) {
 

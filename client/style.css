@@ -401,3 +401,32 @@ textarea{
 .buttoes button:active{
     transform: scale(0.95);
 }
+
+.barra-pesquisa {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin: 20px 0 40px;
+}
+
+.barra-pesquisa input {
+    width: 60%;
+    max-width: 600px;
+    padding: 15px 20px;
+    border: 2px solid #3434FF;
+    border-radius: 30px;
+    outline: none;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-shadow: 0 4px 10px rgba(45, 45, 255, 0.15);
+    transition: 0.3s;
+}
+
+.barra-pesquisa input:focus {
+    border-color: #0077cc;
+    box-shadow: 0 4px 15px rgba(45, 45, 255, 0.35);
+}
+
+.barra-pesquisa input::placeholder {
+    color: #888;
+}
