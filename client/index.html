@@ -9,22 +9,23 @@
 </head>
 
 <body>
-<header class="cabecalho">
-    <div class="topo-nav">
-        <div class="logo">
-            <img src="/docs/logo.png" alt="Logo Páginas ao Vento">
+    <header class="cabecalho">
+        <div class="topo-nav">
+            <div class="logo">
+                <img src="/docs/logo.png" alt="Logo Páginas ao Vento">
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#livros">Livros</a></li>
+                    <li><a href="#informacoes">Informaçoes</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
         </div>
-        <nav class="navbar">
-            <ul>
-                <li><a href="#livros">Livros</a></li>
-                <li><a href="#informacoes">Informações</a></li>
-            </ul>
-        </nav>
-    </div>
-    <div class="banner">
-        <img src="/docs/banner.png" alt="Banner da loja">
-    </div>
-</header>
+        <div class="banner">
+            <img src="/docs/banner.png" alt="Banner da loja">
+        </div>
+    </header>
     <main class="container">
         <div class="titulo-secao">
             <div class="principal">
@@ -41,20 +42,40 @@
             <section class="sobreNos">
                 <div class="card">
                     <h2>Sobre Nós</h2>
-                    <p>Somos a Páginas ao Vento, sua loja favorita de mangás e HQs. A Páginas ao Vento foi criada com o intuito de facilitar o acesso à cultura de mangás e HQs para todos os públicos.</p>
+                    <p>Somos a Páginas ao Vento, sua loja favorita de mangás e HQs. A Páginas ao Vento foi criada com o
+                        intuito de facilitar o acesso à cultura de mangás e HQs para todos os públicos.</p>
                 </div>
             </section>
             <section class="compras">
                 <div class="card">
                     <h2>Como realizar uma compra?</h2>
-                    <p>Vá para a página web da loja clicando no cabeçalho "Livros", escolha um mangá ou HQ de sua preferência e clique em comprar. Após isso, escolha a forma de pagamento e sua localização. Finalize a compra e se divirta com seu livro!</p>
+                    <p>Vá para a página web da loja clicando no cabeçalho "Livros", escolha um mangá ou HQ de sua
+                        preferência e clique em comprar. Após isso, escolha a forma de pagamento e sua localização.
+                        Finalize a compra e se divirta com seu livro!</p>
                 </div>
             </section>
         </div>
+    </section>
+    <section id="contato">
+        <h2>Contate-nos</h2>
+        <form>
+            <label>Nome:</label>
+            <input type="text" required>
+            <label>Email:</label>
+            <input type="email" required>
+            <label>Mensagem</label>
+            <textarea required></textarea>
+            <div class="buttoes">
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpar</button>
+            </div>
+        </form>
+
     </section>
     <footer>
         <p>© 2026 - Páginas ao Vento - Todos os direitos reservados.</p>
     </footer>
     <script src="../script.js"></script>
 </body>
+
 </html>
